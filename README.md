@@ -1,31 +1,15 @@
-# Hi there, I'm Boric 👋
+### Hi, I'm Boric<img src="./assets/cursor.svg" width="5" height="18" alt="">
 
-![Agent workflow — Retrieve, Reason, Verify](./assets/agent-flow.svg)
+I build AI agents that search documents, analyze data, and check their work.
 
-### AI Agent Engineering · Data Science · AI Applications
-I build AI agents and data-driven applications that solve real-world problems.
-My interests lie at the intersection of intelligent systems, data engineering,
-and practical AI applications.
+**Working on**  
+[QAagent](https://github.com/Vanisfor/QAagent) · Retrieval and evidence checking  
+Data agents · Automated analysis and reporting
 
----
+**Tools**  
+Python · SQL · TypeScript · LangGraph · FastAPI · PostgreSQL · Docker
 
-### 🔭 What I'm Working On
-
-- **Agentic RAG** — Building reliable knowledge retrieval and reasoning systems.
-- **Data Agents** — Automating data processing, analysis, and reporting.
-- **Agent Infrastructure** — Exploring tool use, memory, orchestration, and evaluation.
-
-### 🛠️ Tech Stack
-
-- **Languages** — Python, SQL, TypeScript
-- **AI & Agents** — LangGraph, LangChain, RAG, MCP
-- **Data** — Pandas, NumPy, PostgreSQL, OpenSearch, Neo4j
-- **Backend & Infrastructure** — FastAPI, Docker, Git
-
-### 🌱 Currently Exploring
-
-Agentic RL · Multi-Agent Systems · Context Engineering · Agent Evaluation
-
----
+**Exploring**  
+Agent evaluation · Context engineering · Multi-agent systems
 
 > Boil things down to their fundamental truths and reason up from there.
