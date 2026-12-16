@@ -1,7 +1,5 @@
 # Hi there, I'm Boric 👋
 
-![Agent workflow — Retrieve, Reason, Verify](./assets/agent-flow.svg)
-
 ### AI Agent Engineering · Data Science · AI Applications
 I build AI agents and data-driven applications that solve real-world problems.
 My interests lie at the intersection of intelligent systems, data engineering,
