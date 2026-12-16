@@ -1,22 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="146" viewBox="0 0 900 146" role="img" aria-labelledby="title">
-<title id="title">Boric's agent workflow: retrieve, reason, verify</title>
-<style>
-text{font:600 26px monospace;fill:#e6f4ff;text-anchor:middle}
-.track,.pulse{fill:none;stroke:#254569;stroke-width:3}
-.pulse{stroke:#61e7dc;stroke-dasharray:30 870;stroke-linecap:round;animation:flow 5s linear infinite}
-@keyframes flow{from{stroke-dashoffset:30}to{stroke-dashoffset:-870}}
-@media(prefers-reduced-motion:reduce){.pulse{animation:none;stroke-dasharray:none;opacity:.45}}
-</style>
-<defs>
-<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#102a46"/><stop offset="1" stop-color="#091321"/></linearGradient>
-<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#91caff" opacity=".17"/></pattern>
-</defs>
-<rect width="900" height="146" rx="18" fill="url(#sky)"/>
-<rect width="900" height="146" rx="18" fill="url(#dots)"/>
-<path class="track" d="M0 20 C80 20 80 49 150 49 S350 24 450 49 S650 74 750 49 C820 49 820 20 900 20"/><path class="pulse" pathLength="900" d="M0 20 C80 20 80 49 150 49 S350 24 450 49 S650 74 750 49 C820 49 820 20 900 20"/>
-<path class="track" d="M0 78 C80 78 80 49 150 49 S350 74 450 49 S650 24 750 49 C820 49 820 78 900 78"/><path class="pulse" pathLength="900" d="M0 78 C80 78 80 49 150 49 S350 74 450 49 S650 24 750 49 C820 49 820 78 900 78"/>
-<path class="track" d="M0 49 C80 49 80 49 150 49 S350 49 450 49 S650 49 750 49 C820 49 820 49 900 49"/><path class="pulse" pathLength="900" d="M0 49 C80 49 80 49 150 49 S350 49 450 49 S650 49 750 49 C820 49 820 49 900 49"/>
-<g transform="translate(150 49)"><circle r="21" fill="#65ecdc" opacity=".12"/><circle r="12" fill="#10233d" stroke="#69e8db" stroke-width="2"/><circle r="5" fill="#a6fff2"/><text y="63">Retrieve</text></g>
-<g transform="translate(450 49)"><circle r="21" fill="#65ecdc" opacity=".12"/><circle r="12" fill="#10233d" stroke="#69e8db" stroke-width="2"/><circle r="5" fill="#a6fff2"/><text y="63">Reason</text></g>
-<g transform="translate(750 49)"><circle r="21" fill="#65ecdc" opacity=".12"/><circle r="12" fill="#10233d" stroke="#69e8db" stroke-width="2"/><circle r="5" fill="#a6fff2"/><text y="63">Verify</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="26" viewBox="0 0 480 26">
+  <title>Retrieve, Reason, Verify</title>
+  <style>
+    svg { color: #59636e }
+    @media (prefers-color-scheme: dark) { svg { color: #adb6c0 } }
+    @keyframes flow {
+      0%, 100% { opacity: 0 }
+      10%, 90% { opacity: 1 }
+      44% { transform: translateX(104px); opacity: 0 }
+      35%, 65% { opacity: 1 }
+      56% { transform: translateX(184px); opacity: 0 }
+      100% { transform: translateX(288px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      circle { animation: flow 8s ease-in-out infinite }
+    }
+  </style>
+  <g fill="currentColor" font-family="system-ui, sans-serif" font-size="15">
+    <text y="18">Retrieve</text>
+    <text x="216" y="18" text-anchor="middle">Reason</text>
+    <text x="432" y="18" text-anchor="end">Verify</text>
+    <path d="M72 13.5H176M256 13.5H360" stroke="currentColor" opacity=".32"/>
+    <circle cx="72" cy="13.5" r="2.5" opacity="0"/>
+  </g>
 </svg>
