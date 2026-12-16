@@ -26,4 +26,4 @@ Agentic RL · Multi-Agent Systems · Context Engineering · Agent Evaluation
 
 ---
 
-> Building intelligent systems, one experiment at a time.
+> Boil things down to their fundamental truths and reason up from there.
