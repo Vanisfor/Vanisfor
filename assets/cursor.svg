@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="5" height="21" viewBox="0 0 5 21">
-  <style>
-    @keyframes blink { 50% { opacity: .15 } }
-    @media (prefers-reduced-motion: no-preference) {
-      rect { animation: blink 2s ease-in-out infinite }
-    }
-  </style>
-  <rect x="2" width="2" height="21" rx="1" fill="#808891"/>
-</svg>
